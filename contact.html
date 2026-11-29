@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Carlos Alberto Hernández</title>
+    <meta
+      name="description"
+      content="Request a free house cleaning or pressure washing quote in Ocala, Florida. Call (813) 860-2731 or email carlosah671@gmail.com."
+    />
+    <link rel="icon" href="./images/logo-transparent.png" type="image/png" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./" aria-label="Carlos Alberto Hernández home">
+          <img
+            class="brand-logo"
+            src="./images/logo-transparent.png"
+            alt="Carlos Alberto Hernández"
+            width="240"
+            height="89"
+          />
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="./">Home</a>
+          <a href="./services.html">Services</a>
+          <a href="./contact.html" aria-current="page">Contact Us</a>
+        </nav>
+        <a class="header-phone" href="tel:+18138602731">(813) 860-2731</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Contact us</p>
+          <h1>Free quote. Fast reply.</h1>
+          <p>
+            Call, email or send the form - tell us your area, home needs and whether you want cleaning, pressure washing
+            or both.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <aside class="contact-card reveal">
+            <h2>Direct contact</h2>
+            <div class="contact-rows">
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+18138602731">(813) 860-2731</a>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:carlosah671@gmail.com">carlosah671@gmail.com</a>
+              </div>
+              <div>
+                <strong>Area</strong>
+                <span>Ocala, Florida 34480</span>
+              </div>
+              <div>
+                <strong>Services</strong>
+                <span>House cleaning · Pressure washing</span>
+              </div>
+              <div>
+                <strong>Quotes</strong>
+                <span>Always free</span>
+              </div>
+            </div>
+          </aside>
+
+          <div class="reveal">
+            <h2 class="section-title" style="margin-bottom: 1.25rem">Send a message</h2>
+            <form class="form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="contact" />
+              <p class="sr-only">
+                <label>Do not fill this out: <input name="bot-field" /></label>
+              </p>
+
+              <div class="form-row two">
+                <div class="field">
+                  <label for="name">Name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+                </div>
+              </div>
+
+              <div class="form-row two">
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" autocomplete="email" required />
+                </div>
+                <div class="field">
+                  <label for="area">Area / ZIP</label>
+                  <input id="area" name="area" type="text" placeholder="e.g. Ocala 34480" required />
+                </div>
+              </div>
+
+              <div class="form-row two">
+                <div class="field">
+                  <label for="home">Home / property</label>
+                  <input id="home" name="home" type="text" placeholder="e.g. 3 bed house" />
+                </div>
+                <div class="field">
+                  <label for="service">Service interest</label>
+                  <select id="service" name="service">
+                    <option value="Not sure yet">Not sure yet</option>
+                    <option value="House cleaning">House cleaning</option>
+                    <option value="Pressure washing">Pressure washing</option>
+                    <option value="Both">Both</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Anything we should know - rooms to focus on, driveway size, preferred day"
+                  required
+                ></textarea>
+              </div>
+
+              <p class="form-note">Prefer to talk? Call <a href="tel:+18138602731">(813) 860-2731</a>.</p>
+              <button class="btn btn-primary" type="submit">Send free quote request</button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <img class="footer-logo" src="./images/logo-white.png" alt="Carlos Alberto Hernández" width="240" height="89" />
+          <p>House cleaning and pressure washing for Ocala, Florida 34480.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <div class="footer-links">
+            <a href="./">Home</a>
+            <a href="./services.html">Services</a>
+            <a href="./contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <div class="footer-contact">
+            <a href="tel:+18138602731">(813) 860-2731</a>
+            <a href="mailto:carlosah671@gmail.com">carlosah671@gmail.com</a>
+            <span>Ocala, FL 34480 · Free quotes</span>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-year></span> Carlos Alberto Hernández</span>
+        <span>Ocala, Florida</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+    <script>
+      document.querySelectorAll("[data-year]").forEach((el) => {
+        el.textContent = new Date().getFullYear();
+      });
+    </script>
+  </body>
+</html>

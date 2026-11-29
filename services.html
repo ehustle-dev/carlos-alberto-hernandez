@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services | Carlos Alberto Hernández</title>
+    <meta
+      name="description"
+      content="House cleaning and pressure washing services in Ocala, Florida. Free quotes. Call (813) 860-2731."
+    />
+    <link rel="icon" href="./images/logo-transparent.png" type="image/png" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./" aria-label="Carlos Alberto Hernández home">
+          <img
+            class="brand-logo"
+            src="./images/logo-transparent.png"
+            alt="Carlos Alberto Hernández"
+            width="240"
+            height="89"
+          />
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="./">Home</a>
+          <a href="./services.html" aria-current="page">Services</a>
+          <a href="./contact.html">Contact Us</a>
+        </nav>
+        <a class="header-phone" href="tel:+18138602731">(813) 860-2731</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Services</p>
+          <h1>Cleaning that fits your home.</h1>
+          <p>
+            House cleaning and pressure washing for Ocala, Florida 34480. Tell us what you need and we will send a free
+            quote.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-tight">
+        <div class="container split">
+          <div class="service-list reveal">
+            <article class="service-item">
+              <span class="service-num">01</span>
+              <div>
+                <h3>House cleaning</h3>
+                <p>
+                  Thorough cleans for kitchens, bathrooms, floors, living areas and high-touch surfaces so your home
+                  feels fresh again.
+                </p>
+              </div>
+            </article>
+            <article class="service-item">
+              <span class="service-num">02</span>
+              <div>
+                <h3>Bathroom and kitchen focus</h3>
+                <p>Detail work where it shows - sinks, counters, fixtures, tile and appliances wiped and refreshed.</p>
+              </div>
+            </article>
+            <article class="service-item">
+              <span class="service-num">03</span>
+              <div>
+                <h3>Pressure washing</h3>
+                <p>
+                  Restore driveways, sidewalks, patios and outdoor hard surfaces by lifting dirt, mildew and buildup.
+                </p>
+              </div>
+            </article>
+            <article class="service-item">
+              <span class="service-num">04</span>
+              <div>
+                <h3>Combined visits</h3>
+                <p>Need both inside and outside? Ask for a package quote that covers cleaning and pressure washing.</p>
+              </div>
+            </article>
+          </div>
+          <div class="media-frame reveal">
+            <img
+              src="./images/bathroom.jpg"
+              alt="Clean modern bathroom after a house clean"
+              width="1536"
+              height="1024"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split">
+          <div class="media-frame reveal">
+            <img
+              src="./images/hero-pressure.jpg"
+              alt="Pressure washing outdoor concrete"
+              width="1536"
+              height="1024"
+              loading="lazy"
+            />
+          </div>
+          <div class="reveal">
+            <p class="eyebrow">How it works</p>
+            <h2 class="section-title">Simple quote. Clear next step.</h2>
+            <p class="section-lead">
+              Share your ZIP, home size or surface area, and what you need cleaned. We reply with a free quote and
+              booking options.
+            </p>
+            <div class="feature-grid">
+              <article class="feature">
+                <h3>1. Quote</h3>
+                <p>Send details by form, phone or email.</p>
+              </article>
+              <article class="feature">
+                <h3>2. Plan</h3>
+                <p>We confirm scope, timing and pricing up front.</p>
+              </article>
+              <article class="feature">
+                <h3>3. Clean</h3>
+                <p>We arrive ready to work through your list.</p>
+              </article>
+              <article class="feature">
+                <h3>4. Enjoy</h3>
+                <p>Leave with a home that looks and feels cared for.</p>
+              </article>
+            </div>
+            <div class="btn-group" style="margin-top: 1.5rem">
+              <a class="btn btn-primary" href="./contact.html">Get a free quote</a>
+              <a class="btn btn-outline" href="tel:+18138602731">Call (813) 860-2731</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <img class="footer-logo" src="./images/logo-white.png" alt="Carlos Alberto Hernández" width="240" height="89" />
+          <p>House cleaning and pressure washing for Ocala, Florida 34480.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <div class="footer-links">
+            <a href="./">Home</a>
+            <a href="./services.html">Services</a>
+            <a href="./contact.html">Contact Us</a>
+          </div>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <div class="footer-contact">
+            <a href="tel:+18138602731">(813) 860-2731</a>
+            <a href="mailto:carlosah671@gmail.com">carlosah671@gmail.com</a>
+            <span>Ocala, FL 34480 · Free quotes</span>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-year></span> Carlos Alberto Hernández</span>
+        <span>Ocala, Florida</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+    <script>
+      document.querySelectorAll("[data-year]").forEach((el) => {
+        el.textContent = new Date().getFullYear();
+      });
+    </script>
+  </body>
+</html>
