@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" fill="none" role="img" aria-hidden="true">
+  <title>Floor plan</title>
+  <!-- Tidy line drawing, not a blueprint. Rooms are grouped for the Builder
+       to turn into buttons (hover/focus fills Lanai Sky). Labels in Parkinsans 800. -->
+  <style>
+    .plan-label {
+      font-family: Parkinsans, "Parkinsans", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 22px;
+      fill: #0B3158;
+      text-anchor: middle;
+      dominant-baseline: middle;
+    }
+    .plan-room { fill: #FFFFFF; stroke: #0B3158; stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+    .plan-outer { fill: none; stroke: #0B3158; stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+    .plan-door { stroke: #0B3158; stroke-width: 4; stroke-linecap: round; fill: none; }
+    .plan-slider { stroke: #0B3158; stroke-width: 3; stroke-linecap: round; fill: none; }
+  </style>
+  <g id="cah-floor-plan">
+    <rect class="plan-outer" x="40" y="36" width="620" height="448" rx="6"/>
+
+    <!-- Bedrooms (top left / centre) -->
+    <g id="room-bedrooms" data-room="bedrooms">
+      <rect class="plan-room" x="40" y="36" width="360" height="188"/>
+      <text class="plan-label" x="220" y="130">Bedrooms</text>
+    </g>
+    <!-- Bath 1 (top right) -->
+    <g id="room-bath-1" data-room="bathrooms">
+      <rect class="plan-room" x="400" y="36" width="140" height="188"/>
+      <text class="plan-label" x="470" y="130">Bath</text>
+    </g>
+    <!-- Bath 2 (top far right) -->
+    <g id="room-bath-2" data-room="bathrooms">
+      <rect class="plan-room" x="540" y="36" width="120" height="188"/>
+      <text class="plan-label" x="600" y="130">Bath</text>
+    </g>
+    <!-- Hall and entry (left spine, front door at the bottom) -->
+    <g id="room-hall-entry" data-room="hall-entry">
+      <rect class="plan-room" x="40" y="224" width="120" height="260"/>
+      <text class="plan-label" x="100" y="330">
+        <tspan x="100" dy="-14">Hall and</tspan>
+        <tspan x="100" dy="28">entry</tspan>
+      </text>
+      <!-- Front door tick at the bottom of the hall -->
+      <path class="plan-door" d="M78 484 L78 484 L122 484"/>
+      <path class="plan-door" d="M100 484 A22 22 0 0 1 122 462"/>
+    </g>
+    <!-- Living areas (bottom centre, sliders on the front wall) -->
+    <g id="room-living" data-room="living">
+      <rect class="plan-room" x="160" y="224" width="280" height="260"/>
+      <text class="plan-label" x="300" y="344">Living areas</text>
+      <!-- Sliding-door hint on the front wall -->
+      <path class="plan-slider" d="M200 484 H400"/>
+      <path class="plan-slider" d="M210 476 H280"/>
+      <path class="plan-slider" d="M290 476 H390"/>
+    </g>
+    <!-- Kitchen (bottom right) -->
+    <g id="room-kitchen" data-room="kitchen">
+      <rect class="plan-room" x="440" y="224" width="220" height="260"/>
+      <text class="plan-label" x="550" y="354">Kitchen</text>
+    </g>
+  </g>
+</svg>
