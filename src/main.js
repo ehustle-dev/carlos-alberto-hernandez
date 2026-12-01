@@ -145,7 +145,7 @@ function setupZip() {
     const value = input.value.trim();
     let text = "ZIP codes are 5 digits. Try again.";
     if (/^\d{5}$/.test(value)) {
-      text = value === "34480" ? "That's home base." : "Send it anyway. Carlos will tell you straight away.";
+      text = value === "34480" ? "That's home base." : "Send it anyway.";
       const target = document.querySelector('#quote-form input[name="zip"]');
       if (target) target.value = value;
     }

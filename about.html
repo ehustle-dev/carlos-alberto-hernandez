@@ -67,10 +67,10 @@
       </div>
       <div class="hero-panel">
         <picture class="hero-photo">
-      <source media="(max-width: 900px)" type="image/webp" srcset="/images/photos/cleaning-kit-hallway-16x9-1536w.webp 1536w, /images/photos/cleaning-kit-hallway-16x9-1024w.webp 1024w, /images/photos/cleaning-kit-hallway-16x9-768w.webp 768w" sizes="100vw">
-      <source media="(max-width: 900px)" type="image/jpeg" srcset="/images/photos/cleaning-kit-hallway-16x9-1536w.jpg 1536w, /images/photos/cleaning-kit-hallway-16x9-1024w.jpg 1024w, /images/photos/cleaning-kit-hallway-16x9-768w.jpg 768w" sizes="100vw">
-      <source type="image/webp" srcset="/images/photos/cleaning-kit-hallway-3x2-1536w.webp 1536w, /images/photos/cleaning-kit-hallway-3x2-1024w.webp 1024w, /images/photos/cleaning-kit-hallway-3x2-768w.webp 768w" sizes="(max-width: 900px) 100vw, 50vw">
-      <img src="/images/photos/cleaning-kit-hallway-3x2-1536w.jpg" alt="Cleaning caddy with gloves and brushes, a teal bucket and a mop on a wood floor." width="1536" height="1024" class="pos-center" fetchpriority="high" decoding="async">
+      <source media="(max-width: 900px)" type="image/webp" srcset="/images/photos/living-room-sliders-lanai-hero-16x9-1536w.webp 1536w, /images/photos/living-room-sliders-lanai-hero-16x9-1024w.webp 1024w, /images/photos/living-room-sliders-lanai-hero-16x9-768w.webp 768w" sizes="100vw">
+      <source media="(max-width: 900px)" type="image/jpeg" srcset="/images/photos/living-room-sliders-lanai-hero-16x9-1536w.jpg 1536w, /images/photos/living-room-sliders-lanai-hero-16x9-1024w.jpg 1024w, /images/photos/living-room-sliders-lanai-hero-16x9-768w.jpg 768w" sizes="100vw">
+      <source type="image/webp" srcset="/images/photos/living-room-sliders-lanai-hero-3x2-1536w.webp 1536w, /images/photos/living-room-sliders-lanai-hero-3x2-1024w.webp 1024w, /images/photos/living-room-sliders-lanai-hero-3x2-768w.webp 768w" sizes="(max-width: 900px) 100vw, 50vw">
+      <img src="/images/photos/living-room-sliders-lanai-hero-3x2-1536w.jpg" alt="Bright Florida living room with a sofa and coffee table, and sliding doors open to a screened lanai and palm trees." width="1536" height="1024" class="pos-center" fetchpriority="high" decoding="async">
     </picture>
         <div class="house-wrap"><svg class="chimney" viewBox="0 0 36 40" aria-hidden="true" fill="none" stroke="#0B3158" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 36 V6 H32 V20"/></svg><div class="house">
       <svg class="roof-stroke roof-stroke-lg" viewBox="0 0 400 64" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="#0B3158" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" d="M4 60 L200 4 L396 60"/></svg>
@@ -78,7 +78,7 @@
       <div class="box-stroke" aria-hidden="true"></div>
       <p class="house-legend">Get a quote</p>
       <!-- Max: wire sending later. action="#" on purpose. No FormSubmit, Netlify, or mailto action. -->
-      <form class="quote-form is-expanded" id="quote-form" name="contact" action="#" method="post" enctype="multipart/form-data" novalidate data-email-required="false">
+      <form class="quote-form" id="quote-form" name="contact" action="#" method="post" enctype="multipart/form-data" novalidate data-email-required="false">
         <input type="hidden" name="page" value="About">
         <div class="hp"><label>Company <input name="bot-field" type="text" tabindex="-1" autocomplete="off"></label></div>
         <fieldset class="pane-field">
@@ -96,7 +96,7 @@
       <input id="name" name="name" type="text" autocomplete="name" placeholder="First and last name" aria-describedby="name-error">
       
       <p class="field-error" id="name-error"></p>
-    </div><div class="field field-phone">
+    </div><div class="pair"><div class="field field-phone">
       <label for="phone">Phone</label>
       <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="phone-help phone-error">
       <p class="field-help" id="phone-help">So Carlos can call you about the quote.</p>
@@ -106,13 +106,13 @@
       <input id="zip" name="zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="5 digits" aria-describedby="zip-help zip-error">
       <p class="field-help" id="zip-help">So Carlos knows where the house is. No street address needed yet.</p>
       <p class="field-error" id="zip-error"></p>
-    </div><div class="field field-notes">
+    </div></div><button class="details-toggle" type="button" aria-expanded="false" aria-controls="more-fields">Add more details</button>
+      <div class="form-more" id="more-fields"><div class="field field-notes">
       <label for="message">Anything else?</label>
       <textarea id="message" name="message" rows="3" class="" placeholder="Pets at home, a stain that won't shift, or a date you need it done by." aria-describedby="message-error"></textarea>
       
       <p class="field-error" id="message-error"></p>
-    </div><button class="details-toggle" type="button" aria-expanded="true" aria-controls="more-fields">Fewer details</button>
-      <div class="form-more" id="more-fields"><fieldset class="group group-inside">
+    </div><fieldset class="group group-inside">
       <legend>Inside</legend>
       <div class="field field-beds">
       <label for="bedrooms">Bedrooms</label>
@@ -201,12 +201,12 @@
     <section class="section band-navy close-wrap">
     <div class="wrap close">
       <div class="close-copy">
-        <h2>Ask Carlos about your house. Call (813) 860-2731.</h2>
+        <h2>Ask Carlos about your house. Call <span class="nowrap">(813) 860-2731</span>.</h2>
         <a class="display phone" href="tel:+18138602731">(813) 860-2731</a>
         <p class="fine">Ocala, FL 34480. No payment online.</p>
         <div class="close-actions">
           <a class="btn btn-on-navy" href="/carlos-alberto-hernandez/quote.html"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Get a quote</a>
-          <a class="btn btn-call-on-navy" href="tel:+18138602731"><svg class="handset" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7.2 3.8h2.2l1.2 3.2-1.6 1.5a12 12 0 0 0 5.5 5.5l1.5-1.6 3.2 1.2v2.2c0 .8-.7 1.6-1.6 1.6C9.2 17.4 3.6 11.8 3.6 5.4c0-.9.8-1.6 1.6-1.6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Call (813) 860-2731</a>
+          <a class="btn btn-call-on-navy" href="tel:+18138602731"><svg class="handset" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7.2 3.8h2.2l1.2 3.2-1.6 1.5a12 12 0 0 0 5.5 5.5l1.5-1.6 3.2 1.2v2.2c0 .8-.7 1.6-1.6 1.6C9.2 17.4 3.6 11.8 3.6 5.4c0-.9.8-1.6 1.6-1.6Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Call</a>
         </div>
       </div>
       <div class="close-house" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" fill="none" role="img" aria-hidden="true">

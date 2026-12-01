@@ -70,21 +70,21 @@
       </g>
     </g>
     <text class="el-group el-tag" x="36" y="40">Soft wash</text>
-    <path class="el-line el-leader" d="M120 84 L250 140"/>
+    <path class="el-line el-leader" d="M100 78 L168 208"/>
     <text class="el-label el-tag" x="36" y="88">Roof</text>
-    <path class="el-line el-leader" d="M84 210 L155 280"/>
+    <path class="el-line el-leader" d="M108 206 L180 310"/>
     <text class="el-label el-tag" x="36" y="214">Walls</text>
-    <path class="el-line el-leader" d="M520 80 L430 150"/>
+    <path class="el-line el-leader" d="M512 72 L400 200"/>
     <text class="el-label el-tag" x="528" y="84">Soffits and trim</text>
-    <path class="el-line el-leader" d="M760 250 L660 290"/>
+    <path class="el-line el-leader" d="M684 246 L590 330"/>
     <text class="el-label el-tag" x="700" y="236">
       <tspan x="700">Lanai</tspan>
       <tspan x="700" dy="22">screens</tspan>
     </text>
     <text class="el-group el-tag" x="36" y="520">Pressure</text>
-    <path class="el-line el-leader" d="M160 524 L120 478"/>
+    <path class="el-line el-leader" d="M140 522 L200 448"/>
     <text class="el-label el-tag" x="36" y="548">Driveway</text>
-    <path class="el-line el-leader" d="M360 524 L246 400"/>
+    <path class="el-line el-leader" d="M340 518 L246 412"/>
     <text class="el-label el-tag" x="300" y="548">Sidewalk</text>
   </g>
 </svg>
