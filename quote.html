@@ -32,7 +32,7 @@
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":["HouseCleaning","LocalBusiness"],"name":"Carlos Alberto Hernández","url":"https://ehustle-dev.github.io/carlos-alberto-hernandez/","telephone":"+1-813-860-2731","email":"carlosah671@gmail.com","image":"https://ehustle-dev.github.io/carlos-alberto-hernandez/images/social/og-image-1200x630.jpg","address":{"@type":"PostalAddress","addressLocality":"Ocala","addressRegion":"FL","postalCode":"34480","addressCountry":"US"},"areaServed":{"@type":"AdministrativeArea","name":"Ocala, FL 34480"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"House cleaning","serviceType":"House cleaning"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pressure washing","serviceType":"Pressure washing"}}]}</script>
 </head>
-<body>
+<body class="has-photo">
   <a class="skip" href="#content">Skip to the content</a>
   <header class="site-header">
     <div class="header-inner">
@@ -66,23 +66,20 @@
         <p class="lead">Pick a pane, fill in what you know, and add photos if you have them.</p>
         <div class="talk">
           <h2>Rather talk it through?</h2>
-          <a class="display phone" href="tel:+18138602731">(813) 860-2731</a>
           <a href="mailto:carlosah671@gmail.com">carlosah671@gmail.com</a>
           <p>Ocala, FL 34480</p>
         </div>
-        <ol class="next">
-          <li><strong>Tell us what needs cleaning.</strong> Pick a pane, add the rooms or surfaces, and send a photo if you have one.</li>
-          <li><strong>Get your quote.</strong> Carlos sets out what's included and the price before anything is booked.</li>
-          <li><strong>The visit.</strong> We clean what's on the quote, on the day you agreed.</li>
-          <li><strong>The walkthrough.</strong> Before Carlos leaves, you check the rooms and surfaces against the quote.</li>
-        </ol>
-      </div>
-      <div class="hero-panel">
+        </div>
+      <div class="hero-panel"><picture class="hero-photo">
+      <source type="image/webp" srcset="/images/photos/lanai-through-sliders-4x5-756w.webp 756w, /images/photos/lanai-through-sliders-4x5-640w.webp 640w, /images/photos/lanai-through-sliders-4x5-480w.webp 480w" sizes="100vw">
+      <source type="image/jpeg" srcset="/images/photos/lanai-through-sliders-4x5-756w.jpg 756w, /images/photos/lanai-through-sliders-4x5-640w.jpg 640w, /images/photos/lanai-through-sliders-4x5-480w.jpg 480w" sizes="100vw">
+      <img src="/images/photos/lanai-through-sliders-4x5-756w.jpg" alt="Screened lanai seen through open sliding doors, with palms and a pond beyond the screen." width="756" height="945" class="pos-center" fetchpriority="high" decoding="async">
+    </picture>
         
-        <div class="house-wrap"><svg class="chimney" viewBox="0 0 36 40" aria-hidden="true" fill="none" stroke="#0B3158" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 36 V6 H32 V20"/></svg><div class="house">
-      <svg class="roof-stroke roof-stroke-lg" viewBox="0 0 400 64" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="#0B3158" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" d="M4 60 L200 4 L396 60"/></svg>
-      <svg class="roof-stroke roof-stroke-sm" viewBox="0 0 400 44" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="#0B3158" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" d="M4 40 L200 4 L396 40"/></svg>
-      <div class="box-stroke" aria-hidden="true"></div>
+        <div class="house-wrap"><div class="house">
+      
+      
+      
       <p class="house-legend">Get a quote</p>
       <!-- Max: wire sending later. action="#" on purpose. No FormSubmit, Netlify, or mailto action. -->
       <form class="quote-form is-full" id="quote-form" name="contact" action="#" method="post" enctype="multipart/form-data" novalidate data-email-required="true">
@@ -175,7 +172,7 @@
     </div>
         <div class="form-actions">
           <button class="btn btn-quote" type="submit"><span class="win" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Send for a quote</button>
-          <p class="or-call">Or call <a href="tel:+18138602731">(813) 860-2731</a></p>
+          
           <p class="field-help">No payment. Carlos replies with a quote.</p>
         </div>
       </form>
